@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Simple Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <div class="logo">SimpleShop</div>
+        <input type="text" placeholder="Search for products..." />
+        <div class="cart">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main>
+        <div class="product-grid">
+            <div class="product" data-name="Smartphone" data-price="19999">
+                <img src="images/product1.jpg" alt="Smartphone" />
+                <h3>Smartphone</h3>
+                <p>Price: ₹19999</p>
+                <button onclick="addToCart(this)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-name="Headphones" data-price="1999">
+                <img src="images/product2.jpg" alt="Headphones" />
+                <h3>Headphones</h3>
+                <p>Price: ₹1999</p>
+                <button onclick="addToCart(this)">Add to Cart</button>
+            </div>
+
+            <div class="product" data-name="Smartwatch" data-price="4999">
+                <img src="images/product3.jpg" alt="Smartwatch" />
+                <h3>Smartwatch</h3>
+                <p>Price: ₹4999</p>
+                <button onclick="addToCart(this)">Add to Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
